@@ -26,7 +26,7 @@ To add another app, create its directory and privacy page, link it from `index.h
 - Confirm actual Sentry and PostHog retention settings and record the precise periods when verified. The initial text describes retention criteria and links provider rules; it does not invent project-specific settings or promise automatic deletion on consent withdrawal.
 - Check the declared audience and any applicable parental-consent requirements before targeting minors. This policy does not create an age-verification mechanism.
 - Recheck actual SDK behavior and the Google Play Data safety / App Store privacy answers against the shipped binary.
-- Add an accessible policy link inside the app and enter the policy URL in the store metadata.
+- Verify the accessible policy link in the shipped app build and enter the policy URL in the store metadata. The Rule Shift settings link is implemented; an already-built binary needs rebuilding to include it.
 - Update the policy and disclosures before enabling ads, accounts, remote scores, online multiplayer or other new processing.
 
 The policy is a description of the reviewed implementation and is not a certification of legal or store compliance. Deployment does not submit or approve the app on any store.
