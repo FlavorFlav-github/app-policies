@@ -1,0 +1,42 @@
+# App policies
+
+Public privacy pages for apps published by **Yassine EL HAOAURI**.
+
+Contact: **yassine.elhaouari@outlook.fr**.
+
+## Rule Shift
+
+- Bilingual privacy policy: https://flavorflav-github.github.io/app-policies/rule-shift/privacy.html
+- French anchor: `rule-shift/privacy.html#fr`
+- English anchor: `rule-shift/privacy.html#en`
+- Android package: `com.rule.shift.app`
+
+This repository contains public HTML and CSS only. It must not contain application source code, environment files, private keys or service credentials. The app remains in its separate private repository.
+
+## Publishing
+
+GitHub Pages publishes the root of the `main` branch. `.nojekyll` keeps the site a plain static site. No dependency installation, JavaScript, cookies or analytics are used by these pages. GitHub operates the hosting infrastructure and may collect technical connection logs as described in the policy.
+
+To add another app, create its directory and privacy page, link it from `index.html` and keep its disclosures separate. Do not change the existing Rule Shift URL when updating its policy.
+
+## Maintenance before a store release
+
+- Keep the FR/EN versions equivalent and update the revision date.
+- The initial policy describes the current beta: local game save, Sentry diagnostics, opt-in PostHog analytics, no enabled ads or in-app purchases.
+- Confirm actual Sentry and PostHog retention settings and record the precise periods when verified. The initial text describes retention criteria and links provider rules; it does not invent project-specific settings or promise automatic deletion on consent withdrawal.
+- Check the declared audience and any applicable parental-consent requirements before targeting minors. This policy does not create an age-verification mechanism.
+- Recheck actual SDK behavior and the Google Play Data safety / App Store privacy answers against the shipped binary.
+- Add an accessible policy link inside the app and enter the policy URL in the store metadata.
+- Update the policy and disclosures before enabling ads, accounts, remote scores, online multiplayer or other new processing.
+
+The policy is a description of the reviewed implementation and is not a certification of legal or store compliance. Deployment does not submit or approve the app on any store.
+
+## Sources checked on 4 December 2026
+
+- [Google Play user-data policy](https://support.google.com/googleplay/android-developer/answer/10144311)
+- [Apple App Review Guidelines, privacy](https://developer.apple.com/app-store/review/guidelines/#privacy)
+- [PostHog retention and storage](https://posthog.com/docs/privacy/data-storage)
+- [Sentry retention](https://docs.sentry.io/security-legal-pii/security/data-retention-periods/)
+- [GitHub Pages and hosting data](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+
+Validation: page structure, local links and anchors, FR/EN sections, contact and app identity, absence of scripts and external assets; mobile and desktop layout checked before publishing. See Git history for changes.
