@@ -11,6 +11,14 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - English anchor: `rule-shift/privacy.html#en`
 - Android package: `com.rule.shift.app`
 
+## Pétri
+
+- Bilingual privacy policy: https://flavorflav-github.github.io/app-policies/petri/privacy.html
+- French anchor: `petri/privacy.html#fr`
+- English anchor: `petri/privacy.html#en`
+- Android package: `com.petri.game.app`
+- The policy describes the current build: silent PlayFab account keyed by the Unity device identifier, online copy of the progress file, no ads, no in-app purchases, no analytics or crash reporting. Before enabling rewarded ads, in-app purchases, Play Integrity or account deletion, update both language versions, the revision date and the Google Play Data safety answers. In-app account deletion is announced as planned, not available.
+
 This repository contains public HTML and CSS only. It must not contain application source code, environment files, private keys or service credentials. The app remains in its separate private repository.
 
 ## Publishing
