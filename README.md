@@ -10,7 +10,7 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - French anchor: `rule-shift/privacy.html#fr`
 - English anchor: `rule-shift/privacy.html#en`
 - Android package: `com.rule.shift.app`
-- iOS bundle identifier: `com.flavorflav.ruleshift`
+- iOS bundle identifier: `com.rule.shift.app`
 
 ## Pétri
 
