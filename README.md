@@ -19,6 +19,14 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - Android package: `com.petri.game.app`
 - The policy describes the current build: silent PlayFab account keyed by the Unity device identifier, online copy of the progress file, no ads, no in-app purchases, no analytics or crash reporting. Before enabling rewarded ads, in-app purchases, Play Integrity or account deletion, update both language versions, the revision date and the Google Play Data safety answers. In-app account deletion is announced as planned, not available.
 
+## FORMA — Pochoirs
+
+- Bilingual privacy policy: https://flavorflav-github.github.io/app-policies/forma/privacy.html
+- French anchor: `forma/privacy.html#fr`
+- English anchor: `forma/privacy.html#en`
+- Android package and iOS bundle: `io.github.flavorflavgithub.forma`
+- The policy describes the build with ads: local progress, AdMob interstitials with Google UMP consent, no account, analytics or crash reporting. Update both language versions and the store declarations before changing any of these.
+
 This repository contains public HTML and CSS only. It must not contain application source code, environment files, private keys or service credentials. The app remains in its separate private repository.
 
 ## Publishing
