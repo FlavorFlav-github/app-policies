@@ -1,6 +1,6 @@
 # App policies
 
-Public privacy pages for apps published by **Yassine EL HAOAURI**.
+Public privacy pages for apps published by **Yassine EL HAOUARI**.
 
 Contact: **yassine.elhaouari@outlook.fr**.
 
@@ -10,6 +10,7 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - French anchor: `rule-shift/privacy.html#fr`
 - English anchor: `rule-shift/privacy.html#en`
 - Android package: `com.rule.shift.app`
+- iOS bundle identifier: `com.flavorflav.ruleshift`
 
 ## Pétri
 
@@ -38,12 +39,12 @@ To add another app, create its directory and privacy page, link it from `index.h
 ## Maintenance before a store release
 
 - Keep the FR/EN versions equivalent and update the revision date.
-- The initial policy describes the current beta: local game save, Sentry diagnostics, opt-in PostHog analytics, no enabled ads or in-app purchases.
+- The Rule Shift policy describes the monetized release: local game save, Sentry diagnostics, opt-in PostHog analytics, non-personalized AdMob interstitials behind Google UMP consent, no ATT prompt, no in-app purchases.
 - Confirm actual Sentry and PostHog retention settings and record the precise periods when verified. The initial text describes retention criteria and links provider rules; it does not invent project-specific settings or promise automatic deletion on consent withdrawal.
 - Check the declared audience and any applicable parental-consent requirements before targeting minors. This policy does not create an age-verification mechanism.
 - Recheck actual SDK behavior and the Google Play Data safety / App Store privacy answers against the shipped binary.
 - Verify the accessible policy link in the shipped app build and enter the policy URL in the store metadata. The Rule Shift settings link is implemented; an already-built binary needs rebuilding to include it.
-- Update the policy and disclosures before enabling ads, accounts, remote scores, online multiplayer or other new processing.
+- Update the policy and disclosures before enabling personalized ads, accounts, remote scores, online multiplayer or other new processing.
 
 The policy is a description of the reviewed implementation and is not a certification of legal or store compliance. Deployment does not submit or approve the app on any store.
 
