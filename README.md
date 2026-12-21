@@ -25,7 +25,7 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - Bilingual privacy policy: https://flavorflav-github.github.io/app-policies/forma/privacy.html
 - French anchor: `forma/privacy.html#fr`
 - English anchor: `forma/privacy.html#en`
-- Android package and iOS bundle: `io.github.flavorflavgithub.forma`
+- Android package: `io.github.flavorflavgithub.forma`; iOS bundle: `com.forma.game.app`
 - The policy describes the build with ads: local progress, AdMob interstitials with Google UMP consent, no account, analytics or crash reporting. Update both language versions and the store declarations before changing any of these.
 
 This repository contains public HTML and CSS only. It must not contain application source code, environment files, private keys or service credentials. The app remains in its separate private repository.
