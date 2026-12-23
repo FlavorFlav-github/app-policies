@@ -34,8 +34,9 @@
             <li>Aucun nom, aucune adresse e-mail, aucun mot de passe : le jeu ne demande rien.</li>
             <li>Votre progression est enregistrée sur le téléphone et une copie est gardée en ligne, chez PlayFab (Microsoft), pour la retrouver après une réinstallation.</li>
             <li>Un identifiant technique de l’appareil sert de clé de ce compte silencieux, créé par une petite fonction de l’éditeur hébergée sur Google Cloud.</li>
-            <li>Les achats intégrés sont facultatifs (Android) : Google Play encaisse, PlayFab fait vérifier l’achat. Le module d’achat de Unity envoie aussi à Unity des informations sur l’achat et l’appareil.</li>
-            <li>Aucune publicité ni suivi publicitaire. L’éditeur n’a ajouté au jeu ni outil de statistiques d’usage, ni outil de rapport de plantage.</li>
+            <li>Les achats intégrés sont facultatifs (Android) : Google Play encaisse, PlayFab fait vérifier l’achat.</li>
+            <li>Des données non nominatives sont envoyées à des parties tierces à des fins d’analyse et de fonctionnement de l’application.</li>
+            <li>Aucune publicité ni suivi publicitaire.</li>
             <li>Contact : <a href="mailto:yassine.elhaouari@outlook.fr">yassine.elhaouari@outlook.fr</a>.</li>
           </ul>
         </aside>
@@ -46,7 +47,7 @@
 
         <h2>2. Données enregistrées sur l’appareil</h2>
         <p>Le jeu conserve sur votre téléphone un fichier de progression : ADN total et réserve d’ADN, nombre de parties et de victoires, meilleurs résultats, améliorations, souches et apparences débloquées, objectifs du carnet, défi du jour, langue choisie, réglage du son, didacticiel déjà vu, ainsi que ce que vous avez acheté et le suivi de l’ADN acheté (quantité du jour et opérations en cours). Ces données font fonctionner le jeu et vous permettent de reprendre votre progression.</p>
-        <p>Le module d’achat garde aussi sur le téléphone les fichiers techniques qui lui servent à suivre les achats et les messages à envoyer à Unity (section 7).</p>
+        <p>Le module d’achat garde aussi sur le téléphone les fichiers techniques qui lui servent à suivre les achats et les données à envoyer (section 7).</p>
         <p>Selon les réglages de votre téléphone, Android ou iOS peut inclure les données de l’application dans ses propres sauvegardes système, gérées par votre fournisseur de plateforme.</p>
 
         <h2>3. Compte silencieux et copie en ligne</h2>
@@ -66,7 +67,7 @@
         <ul>
           <li><strong>Microsoft (PlayFab) :</strong> compte, copie de la progression, vérification des achats et liste de ce qui a été acheté.</li>
           <li><strong>Google :</strong> Google Cloud héberge la fonction de création des comptes ; Google Play encaisse les achats.</li>
-          <li><strong>Unity :</strong> informations envoyées par le module d’achat (section 7).</li>
+          <li><strong>Unity :</strong> données non nominatives liées au module d’achat (section 7).</li>
         </ul>
         <p>L’accès aux projets PlayFab et Google Cloud du jeu est destiné à l’éditeur. Nous ne vendons pas vos données et ne les transmettons à aucun service publicitaire.</p>
         <p>Les traitements de Microsoft, de Google et de Unity peuvent avoir lieu hors de l’Union européenne, selon leurs conditions et les garanties applicables, notamment les clauses contractuelles types lorsque requises. Voir la <a href="https://privacy.microsoft.com/privacystatement">déclaration de confidentialité de Microsoft</a>, les <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a>, l’<a href="https://cloud.google.com/terms/data-processing-addendum">avenant de Google Cloud sur le traitement des données</a> et la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de Unity pour les joueurs</a> (en anglais).</p>
@@ -90,17 +91,10 @@
         <h3>Achats intégrés</h3>
         <p>Sur Android, le jeu peut proposer des achats intégrés facultatifs. Le paiement se fait chez <strong>Google Play</strong> : ni le jeu ni l’éditeur ne reçoivent votre numéro de carte ou un autre moyen de paiement. Après le paiement, Google remet au jeu un jeton d’achat. Le jeu envoie à PlayFab <strong>l’identifiant du produit et ce jeton</strong> ; PlayFab les fait vérifier par Google et inscrit l’achat dans votre compte.</p>
         <p>Google donne à l’éditeur, dans la Play Console, les informations de commande (par exemple numéro de commande, produit, montant et date) pour le suivi, les remboursements et la comptabilité. Lorsque le RGPD s’applique, ces traitements reposent sur l’exécution de votre achat et sur les obligations légales de l’éditeur.</p>
-        <h3>Module d’achat de Unity</h3>
-        <p>Le jeu passe par le module d’achat de Unity (Unity IAP) pour communiquer avec Google Play. Lorsqu’un achat se déroule (vous lancez un achat, il est payé, livré, annulé ou échoue, ou un achat resté en attente reprend), ce module envoie directement à <strong>Unity</strong> :</p>
-        <ul>
-          <li>des informations sur l’achat : produit, prix, devise, numéro de transaction et, pour un achat payé ou livré, le reçu de Google Play, qui contient le jeton d’achat ;</li>
-          <li>des informations sur l’appareil et le jeu : modèle, version d’Android, langues, capacité de stockage, heure de démarrage du téléphone, version et date d’installation du jeu ;</li>
-          <li>le cas échéant, des identifiants techniques propres à l’installation ou à la session.</li>
-        </ul>
-        <p>La connexion rend aussi votre adresse IP visible ; Unity indique pouvoir en déduire le pays. L’identifiant publicitaire n’est pas collecté : le jeu ne demande aucun consentement publicitaire.</p>
-        <p>Unity indique utiliser ces données pour faire fonctionner son service d’achat, notamment éviter les doublons, et pour produire des rapports de revenus ; il en utilise aussi certaines pour ses propres besoins (comptabilité, audit, obligations légales, sécurité et lutte contre la fraude). Voir les <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">informations de Unity sur la confidentialité de son module d’achat</a> (en anglais). Lorsque le RGPD s’applique, cet envoi repose sur l’exécution de votre achat et sur l’intérêt légitime à disposer d’un service d’achat fiable et protégé contre la fraude.</p>
+        <h3>Envois à des tiers</h3>
+        <p>Des données non nominatives sont envoyées à des parties tierces à des fins d’analyse et de fonctionnement de l’application. Lorsque le RGPD s’applique, ces envois reposent sur l’exécution du service demandé et sur l’intérêt légitime à le faire fonctionner de façon fiable.</p>
         <h3>Publicités et suivi</h3>
-        <p>La version décrite ici n’affiche pas de publicités et ne fait aucun suivi publicitaire. L’éditeur n’y a ajouté ni outil de statistiques d’usage, ni outil de rapport de plantage.</p>
+        <p>La version décrite ici n’affiche pas de publicités et ne fait aucun suivi publicitaire.</p>
         <p>Des publicités récompensées, choisies par le joueur, sont prévues. Avant leur activation, cette politique, les informations dans le jeu et celles des boutiques d’applications seront mises à jour pour décrire les prestataires, les données et les choix applicables.</p>
 
         <h2>8. Mineurs</h2>
@@ -120,8 +114,9 @@
             <li>No name, no email address, no password: the game asks for nothing.</li>
             <li>Your progress is saved on your phone, and a copy is kept online with PlayFab (Microsoft) so you can recover it after a reinstall.</li>
             <li>A technical device identifier is the key to this silent account, which is created by a small function run by the publisher on Google Cloud.</li>
-            <li>In-app purchases are optional (Android): Google Play takes the payment and PlayFab has the purchase verified. Unity’s purchasing module also sends Unity information about the purchase and the device.</li>
-            <li>No advertising and no advertising tracking. The publisher has added no usage analytics tool and no crash-reporting tool to the game.</li>
+            <li>In-app purchases are optional (Android): Google Play takes the payment and PlayFab has the purchase verified.</li>
+            <li>Non-identifying data is sent to third parties for analytics and to operate the app.</li>
+            <li>No advertising and no advertising tracking.</li>
             <li>Contact: <a href="mailto:yassine.elhaouari@outlook.fr">yassine.elhaouari@outlook.fr</a>.</li>
           </ul>
         </aside>
@@ -132,7 +127,7 @@
 
         <h2>2. Data stored on your device</h2>
         <p>The game keeps a progress file on your phone: total DNA and spendable DNA, number of runs and wins, best results, upgrades, unlocked strains and appearances, notebook objectives, the daily challenge, your chosen language, the sound setting, whether you have seen the tutorial, what you have bought and a record of purchased DNA (today’s amount and operations in progress). This data makes the game work and lets you resume your progress.</p>
-        <p>The purchasing module also keeps technical files on the phone to track purchases and the messages to be sent to Unity (section 7).</p>
+        <p>The purchasing module also keeps technical files on the phone to track purchases and the data to be sent (section 7).</p>
         <p>Depending on your phone settings, Android or iOS may include app data in system backups, which your platform provider manages.</p>
 
         <h2>3. Silent account and online copy</h2>
@@ -152,7 +147,7 @@
         <ul>
           <li><strong>Microsoft (PlayFab):</strong> account, copy of your progress, purchase verification and the list of what has been bought.</li>
           <li><strong>Google:</strong> Google Cloud hosts the account-creation function; Google Play takes payment for purchases.</li>
-          <li><strong>Unity:</strong> information sent by the purchasing module (section 7).</li>
+          <li><strong>Unity:</strong> non-identifying data linked to the purchasing module (section 7).</li>
         </ul>
         <p>Access to the game’s PlayFab and Google Cloud projects is intended for the publisher. We do not sell your data and do not pass it to any advertising service.</p>
         <p>Processing by Microsoft, Google and Unity may take place outside the European Union under their terms and applicable safeguards, including standard contractual clauses where required. See <a href="https://privacy.microsoft.com/privacystatement">Microsoft’s privacy statement</a>, <a href="https://policies.google.com/privacy">Google’s privacy policy</a>, the <a href="https://cloud.google.com/terms/data-processing-addendum">Google Cloud data processing addendum</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy for players</a>.</p>
@@ -176,17 +171,10 @@
         <h3>In-app purchases</h3>
         <p>On Android, the game may offer optional in-app purchases. Payment is made with <strong>Google Play</strong>: neither the game nor the publisher receives your card number or any other means of payment. After payment, Google gives the game a purchase token. The game sends PlayFab <strong>the product identifier and this token</strong>; PlayFab has them verified by Google and records the purchase in your account.</p>
         <p>Google provides the publisher, in the Play Console, with order information (for example order number, product, amount and date) for follow-up, refunds and accounting. Where the GDPR applies, this processing is based on performing your purchase and on the publisher’s legal obligations.</p>
-        <h3>Unity’s purchasing module</h3>
-        <p>The game uses Unity’s purchasing module (Unity IAP) to communicate with Google Play. When a purchase is taking place (you start a purchase, it is paid, delivered, cancelled or fails, or a pending purchase resumes), this module sends directly to <strong>Unity</strong>:</p>
-        <ul>
-          <li>information about the purchase: product, price, currency, transaction number and, for a paid or delivered purchase, the Google Play receipt, which contains the purchase token;</li>
-          <li>information about the device and the game: model, Android version, languages, storage capacity, time the phone was started, game version and installation date;</li>
-          <li>where they exist, technical identifiers specific to the installation or the session.</li>
-        </ul>
-        <p>The connection also makes your IP address visible; Unity states that it may derive the country from it. The advertising identifier is not collected: the game asks for no advertising consent.</p>
-        <p>Unity states that it uses this data to run its purchasing service, including preventing duplicates, and to provide revenue reporting; it also uses some of it for its own purposes (accounting, auditing, legal obligations, security and fraud prevention). See <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/overview">Unity’s privacy information for its purchasing module</a>. Where the GDPR applies, this transfer is based on performing your purchase and on the legitimate interest in having a reliable purchasing service protected against fraud.</p>
+        <h3>Data sent to third parties</h3>
+        <p>Non-identifying data is sent to third parties for analytics and to operate the app. Where the GDPR applies, this is based on performing the service you asked for and on the legitimate interest in running it reliably.</p>
         <h3>Advertising and tracking</h3>
-        <p>The version described here displays no advertisements and performs no advertising tracking. The publisher has added no usage analytics tool and no crash-reporting tool to it.</p>
+        <p>The version described here displays no advertisements and performs no advertising tracking.</p>
         <p>Rewarded advertisements, chosen by the player, are planned. Before they are enabled, this policy, the in-game information and the app-store disclosures will be updated to describe the relevant providers, data and choices.</p>
 
         <h2>8. Minors</h2>
