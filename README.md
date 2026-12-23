@@ -18,7 +18,7 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - French anchor: `petri/privacy.html#fr`
 - English anchor: `petri/privacy.html#en`
 - Android package: `com.petri.game.app`
-- The policy describes the current build: silent PlayFab account keyed by the Unity device identifier, online copy of the progress file, no ads, no in-app purchases, no analytics or crash reporting. Before enabling rewarded ads, in-app purchases, Play Integrity or account deletion, update both language versions, the revision date and the Google Play Data safety answers. In-app account deletion is announced as planned, not available.
+- The policy describes the build with the shop: silent PlayFab account keyed by the Unity device identifier and created by the game’s Cloud Run function, online copy of the progress file, optional Google Play purchases (product identifier and purchase token sent to PlayFab), purchase events sent to Unity by Unity IAP, no ads, no analytics or crash reporting added by the publisher. Before enabling rewarded ads, Play Integrity or account deletion, or upgrading Unity or Unity IAP, update both language versions, the revision date and the Google Play Data safety answers. In-app account deletion is announced as planned, not available.
 
 ## FORMA — Pochoirs
 
