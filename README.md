@@ -28,6 +28,14 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - Android package: `io.github.flavorflavgithub.forma`; iOS bundle: `com.forma.game.app`
 - The policy describes the build with ads: local progress, AdMob interstitials with Google UMP consent, no account, analytics or crash reporting. Update both language versions and the store declarations before changing any of these.
 
+## Relais Lumineux
+
+- Bilingual privacy policy: https://flavorflav-github.github.io/app-policies/relais-lumineux/privacy.html
+- French anchor: `relais-lumineux/privacy.html#fr`
+- English anchor: `relais-lumineux/privacy.html#en`
+- Android package and iOS bundle: `com.lights.game.app`
+- The policy describes the build with ads: local progress and daily challenge, non-personalised AdMob interstitials and rewarded hints with Google UMP consent, no account, analytics or crash reporting. Update both language versions and the store declarations before changing any of these.
+
 This repository contains public HTML and CSS only. It must not contain application source code, environment files, private keys or service credentials. The app remains in its separate private repository.
 
 ## Publishing
