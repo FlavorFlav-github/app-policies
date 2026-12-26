@@ -25,7 +25,7 @@ Contact: **yassine.elhaouari@outlook.fr**.
 - Bilingual privacy policy: https://flavorflav-github.github.io/app-policies/forma/privacy.html
 - French anchor: `forma/privacy.html#fr`
 - English anchor: `forma/privacy.html#en`
-- Android package: `io.github.flavorflavgithub.forma`; iOS bundle: `com.forma.game.app`
+- Android package and iOS bundle: `com.forma.game.app`
 - The policy describes the build with ads: local progress, AdMob interstitials with Google UMP consent, no account, analytics or crash reporting. Update both language versions and the store declarations before changing any of these.
 
 ## Relais Lumineux
